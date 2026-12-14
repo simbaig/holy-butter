@@ -81,7 +81,9 @@ Needs the owner:
 - Permission from KK Transport, or a different office photo.
 - An own photo to replace the stock banner.
 Technical, before launch:
-- Hosting and a domain. Then make `og:image` an absolute URL (WhatsApp and Instagram link previews
+- Hosting: live on Vercel at https://holy-butter.vercel.app (from the private GitHub repo simbaig/holy-butter,
+  pushes to main redeploy). `vercel.json` serves `site/`; `.vercelignore` keeps DESIGN.md out. Still needs a domain.
+  Make `og:image` an absolute URL (WhatsApp and Instagram link previews
   need it) and add `og:url`.
 - Optionally delete the unused clips (`bn-*`, `oven-batch`) to slim the upload.
 
