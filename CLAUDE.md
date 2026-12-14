@@ -83,8 +83,8 @@ Needs the owner:
 Technical, before launch:
 - Hosting: live on Vercel at https://holy-butter.vercel.app (from the private GitHub repo simbaig/holy-butter,
   pushes to main redeploy). `vercel.json` serves `site/`; `.vercelignore` keeps DESIGN.md out. Still needs a domain.
-  Make `og:image` an absolute URL (WhatsApp and Instagram link previews
-  need it) and add `og:url`.
+  Link previews: `og:image` is `assets/brand/og.jpg` (1200x630: monogram + classic tin), with absolute URLs,
+  `og:url` and canonical all pointing at holy-butter.vercel.app. Change those to the domain when there is one.
 - Optionally delete the unused clips (`bn-*`, `oven-batch`) to slim the upload.
 
 ## Gotchas
