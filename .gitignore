@@ -1,0 +1,15 @@
+# Not part of the site
+raw/
+context/
+ffpaths.txt
+OPEN-ON-NEW-LAPTOP.md
+
+# Unused clips (kept locally in case an old banner comes back)
+site/assets/v/bn-*
+site/assets/v/oven-batch.*
+
+# OS / editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*.tmp
